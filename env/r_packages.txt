@@ -1,0 +1,7 @@
+lme4 1.1.38
+lmerTest 3.1.3
+emmeans 2.0.4
+Matrix 1.7.4
+dplyr 1.1.4
+tidyr 1.3.2
+readr 2.1.6

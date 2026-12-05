@@ -1,0 +1,8 @@
+OS: Linux-5.4.0-176-generic-x86_64-with-glibc2.31
+CPU: x86_64
+Python: 3.12.2
+numpy blas: mkl-sdl 2023.1
+numpy lapack: dep140137493227056 1.26.4
+R: R version 4.5.2 (2025-10-31)
+R BLAS: /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3
+R LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/liblapack.so.3

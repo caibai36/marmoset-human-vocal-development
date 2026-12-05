@@ -1,0 +1,8 @@
+# Large files, downloaded with ./download_models.sh
+*.pt
+*.ckpt
+model/marmoset_segmentation_classification/test/wav/jay_balanced.wav
+model/marmoset_segmentation_classification/test/wav/nakanishi_balanced.wav
+__pycache__/
+.ipynb_checkpoints/
+*~

@@ -6,3 +6,6 @@ model/marmoset_segmentation_classification/test/wav/nakanishi_balanced.wav
 __pycache__/
 .ipynb_checkpoints/
 *~
+
+# Human example recording and transcript: released after ethics confirmation
+model/mae_feature_extraction/data_example/

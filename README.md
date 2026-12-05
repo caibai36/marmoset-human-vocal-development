@@ -92,6 +92,9 @@ and encoded into a 768-dimensional feature.
 ./human_feature_extraction.sh      # forced-aligned moras of a family recording -> (1742, 768) features
 ```
 
+The example family recording for `human_feature_extraction.sh` (`data_example/`) will be
+released after confirmation of the ethics approval for public sharing.
+
 ## 3. Processing pipeline (`code/`)
 
 These scripts produced the source data from the raw recordings and MRI scans

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Download the trained models and test recordings (3.4 GB) into model/.
-# Run from the repository root:  ./download_models.sh   (needs: pip install huggingface_hub)
+# Run from the repository root:  ./download_models.sh
 set -euo pipefail
-REPO="wubin7416850/marmoset-human-vocal-development"   # Hugging Face model repository
+URL=https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main
 FILES=(
   model/mae_feature_extraction/conf/model/mae_pretrained_model_epoch_400_base_48days.pt
   model/mae_feature_extraction/conf/model/mae_pretrained_model_best_sa.pt
@@ -10,4 +10,7 @@ FILES=(
   model/marmoset_segmentation_classification/test/wav/jay_balanced.wav
   model/marmoset_segmentation_classification/test/wav/nakanishi_balanced.wav
 )
-huggingface-cli download "$REPO" "${FILES[@]}" --local-dir .
+for f in "${FILES[@]}"; do
+  echo "$f"
+  curl -fL --create-dirs -o "$f" "$URL/$f"
+done

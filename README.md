@@ -40,7 +40,7 @@ the scripts print `OK` or `matches`). The notebooks take about 1 min in total on
 |---|---|---|
 | `fig2_dev_stages.ipynb` | Fig. 2d–g: marmoset stages, CH index, MCE, stage boundaries | 6.6 |
 | `fig3_stage_alignment.ipynb` | Fig. 3a: human affective, verbal and MRI stage boundaries | 6.9, 6.11, 6.12 |
-| `fig3b_verbal_topk.py` | Fig. 3b: verbal stage boundaries from the MAE t-SNE features of the top-k moras (k = 1–300; acoustic features only, counts only select the moras; Section 3.3) | 6.9 |
+| `fig3b_verbal_topk.py` | Fig. 3b: verbal stage boundaries from the MAE t-SNE features of the top-k moras (k = 1–300; acoustic features only, counts only select the moras) | 3.3 |
 | `fig4_coadaptation.ipynb` | Fig. 4a–c, Extended Data Fig. 8a: co-adaptation distances, effect sizes, robustness | 6.13–6.15, 6.17 |
 | `stage_permutation_test.py` | Permutation tests of the marmoset, human affective and human verbal stages (p-values, median null MCE) | 6.6.5 |
 | `adaptation_lmm.R` | Co-adaptation linear mixed model with infant-level cluster bootstrap (Section 4.1) | 6.16 |

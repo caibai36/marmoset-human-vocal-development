@@ -2,19 +2,6 @@
 
 Code, trained models and source data for the paper.
 
-The trained models and two test recordings (3.4 GB) are stored on
-[Hugging Face](https://huggingface.co/wubin7416850/marmoset-human-vocal-development).
-Before running the model examples, download them into `model/` with `./download_models.sh`,
-or click the links below and place each file in the folder shown.
-
-| File (link) | Folder |
-|---|---|
-| [mae_pretrained_model_epoch_400_base_48days.pt](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/mae_feature_extraction/conf/model/mae_pretrained_model_epoch_400_base_48days.pt) (1.3 GB) | `model/mae_feature_extraction/conf/model/` |
-| [mae_pretrained_model_best_sa.pt](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/mae_feature_extraction/conf/model/mae_pretrained_model_best_sa.pt) (1.3 GB) | `model/mae_feature_extraction/conf/model/` |
-| [RIKEN2024pretrained_b0family3010_mae_base_48days_best_dev.ckpt](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/marmoset_segmentation_classification/conf/model/RIKEN2024pretrained_b0family3010_mae_base_48days_best_dev.ckpt) (690 MB) | `model/marmoset_segmentation_classification/conf/model/` |
-| [jay_balanced.wav](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/marmoset_segmentation_classification/test/wav/jay_balanced.wav) (115 MB) | `model/marmoset_segmentation_classification/test/wav/` |
-| [nakanishi_balanced.wav](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/marmoset_segmentation_classification/test/wav/nakanishi_balanced.wav) (58 MB) | `model/marmoset_segmentation_classification/test/wav/` |
-
 ```
 figure/   Notebooks, scripts and source data that reproduce the main results (Figs. 2d–g, 3, 4; Extended Data Fig. 8a)
 model/    Trained models with runnable examples (marmoset call detection; MAE feature extraction)
@@ -69,6 +56,20 @@ Source data (`figure/stat/`):
 | `ntt_kana2phone.yaml`, `distinctive_feature.csv` | Mora-to-phoneme dictionary and phoneme-to-distinctive-feature mapping |
 
 ## 2. Trained models (`model/`)
+
+The trained models and two test recordings (3.4 GB) are stored on
+[Hugging Face](https://huggingface.co/wubin7416850/marmoset-human-vocal-development).
+Download them before running the examples with `./download_models.sh`, or click each link and
+place the file in the folder shown:
+
+- `model/mae_feature_extraction/conf/model/`:
+  [mae_pretrained_model_epoch_400_base_48days.pt](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/mae_feature_extraction/conf/model/mae_pretrained_model_epoch_400_base_48days.pt) (1.3 GB),
+  [mae_pretrained_model_best_sa.pt](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/mae_feature_extraction/conf/model/mae_pretrained_model_best_sa.pt) (1.3 GB)
+- `model/marmoset_segmentation_classification/conf/model/`:
+  [RIKEN2024pretrained_b0family3010_mae_base_48days_best_dev.ckpt](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/marmoset_segmentation_classification/conf/model/RIKEN2024pretrained_b0family3010_mae_base_48days_best_dev.ckpt) (690 MB)
+- `model/marmoset_segmentation_classification/test/wav/`:
+  [jay_balanced.wav](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/marmoset_segmentation_classification/test/wav/jay_balanced.wav) (115 MB),
+  [nakanishi_balanced.wav](https://huggingface.co/wubin7416850/marmoset-human-vocal-development/resolve/main/model/marmoset_segmentation_classification/test/wav/nakanishi_balanced.wav) (58 MB)
 
 **Marmoset call segmentation and classification** (`model/marmoset_segmentation_classification`,
 Methods 6.4). MAE-based Transformer that detects and labels calls in long recordings.
